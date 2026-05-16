@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="1st Hub este un salon premium din Timisoara pentru coafura, frizerie, manichiura, pedichiura si servicii beauty."
+    />
+    <title>1st Hub | Beauty Salon Timisoara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#acasa" aria-label="1st Hub - Acasa">
+        <img src="assets/logo.png" alt="1st Hub" />
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Deschide meniul</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="#acasa">Acasa</a>
+        <a href="#despre">Despre</a>
+        <a href="#servicii">Servicii</a>
+        <a href="#echipa">Echipa</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="btn btn-outline header-cta" type="button" data-open-booking>
+        <i data-lucide="calendar-days"></i>
+        Programeaza-te
+      </button>
+    </header>
+
+    <main>
+      <section class="hero section-dark" id="acasa">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Luxury beauty experience</p>
+            <h1>Frumusete premium. Rafinament care <em>se vede.</em></h1>
+            <p class="hero-lead">
+              La 1st Hub, fiecare vizita devine o experienta eleganta. Coafura, frizerie, manichiura si beauty
+              services intr-un spatiu modern, creat pentru oameni care apreciaza stilul, calitatea si atentia la
+              detalii.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" type="button" data-open-booking>
+                <i data-lucide="calendar-days"></i>
+                Programeaza-te acum
+                <i data-lucide="arrow-right"></i>
+              </button>
+              <a class="btn btn-ghost" href="#servicii">Descopera serviciile</a>
+            </div>
+
+            <ul class="trust-list" aria-label="Beneficii 1st Hub">
+              <li><i data-lucide="shield-check"></i> Experienta premium</li>
+              <li><i data-lucide="users"></i> Echipa de profesionisti</li>
+              <li><i data-lucide="gem"></i> Ambient exclusivist</li>
+            </ul>
+
+            <div class="quick-services" aria-label="Servicii populare">
+              <a href="#servicii"><i data-lucide="scissors"></i>Coafor</a>
+              <a href="#servicii"><i data-lucide="scissors"></i>Frizerie</a>
+              <a href="#servicii"><i data-lucide="paintbrush-vertical"></i>Manichiura</a>
+              <a href="#servicii"><i data-lucide="flower-2"></i>Beauty Lounge</a>
+            </div>
+          </div>
+
+          <aside class="rating-card reveal" aria-label="Rating clienti">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <strong>5.0</strong>
+            <span>Peste 500 de cliente multumite</span>
+            <div class="avatar-stack" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <b>+500</b>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="experience section-dark" id="despre">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow centered">Mai mult decat un salon</p>
+            <h2>Experienta 1st Hub</h2>
+            <p>
+              Un loc unde frumusetea intalneste profesionalismul. Ne dedicam fiecarui detaliu pentru a-ti oferi
+              rezultate care iti depasesc asteptarile.
+            </p>
+          </div>
+
+          <div class="feature-row">
+            <article class="feature-card reveal">
+              <img src="assets/exp-salon.jpg" alt="Interior premium 1st Hub" />
+              <div>
+                <span class="icon-ring"><i data-lucide="scissors"></i></span>
+                <h3>Profesionalism</h3>
+                <p>Echipa noastra este formata din specialisti pasionati, mereu la curent cu cele mai noi tendinte.</p>
+              </div>
+            </article>
+            <article class="feature-card reveal">
+              <img src="assets/exp-products.jpg" alt="Produse profesionale de salon" />
+              <div>
+                <span class="icon-ring"><i data-lucide="sparkles"></i></span>
+                <h3>Produse Premium</h3>
+                <p>Folosim produse de calitate superioara pentru rezultate de lunga durata si protectie reala.</p>
+              </div>
+            </article>
+            <article class="feature-card reveal">
+              <img src="assets/exp-interior.jpg" alt="Salon modern cu lumini premium" />
+              <div>
+                <span class="icon-ring"><i data-lucide="flower-2"></i></span>
+                <h3>Ambianta Exclusivista</h3>
+                <p>Un spatiu modern, elegant si relaxant, creat pentru confortul si rasfatul tau.</p>
+              </div>
+            </article>
+            <article class="feature-card reveal">
+              <img src="assets/exp-nails.jpg" alt="Detaliu de manichiura" />
+              <div>
+                <span class="icon-ring"><i data-lucide="gem"></i></span>
+                <h3>Atentie la Detalii</h3>
+                <p>Fiecare serviciu este realizat cu grija si pasiune pentru cea mai buna versiune a ta.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="stats-panel reveal" aria-label="Statistici 1st Hub">
+            <div><i data-lucide="users"></i><strong>500+</strong><span>Clienti multumiti</span></div>
+            <div><i data-lucide="star"></i><strong>5.0</strong><span>Rating mediu</span></div>
+            <div><i data-lucide="calendar-days"></i><strong>7+</strong><span>Ani de experienta</span></div>
+            <div><i data-lucide="badge-check"></i><strong>100%</strong><span>Dedicare si pasiune</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section-dark" id="servicii">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow centered">Servicii premium</p>
+            <h2>Serviciile care iti <em>completeaza stilul</em></h2>
+            <p>
+              De la coafura si frizerie pana la manichiura, pedichiura si beauty services, fiecare detaliu este gandit
+              pentru un rezultat impecabil.
+            </p>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card reveal" data-service="Coafura">
+              <img src="assets/service-clean-hair.jpg" alt="Coafura moderna pentru femei" />
+              <span class="icon-ring"><i data-lucide="scissors"></i></span>
+              <h3>Coafura</h3>
+              <p>Tuns, styling, colorare si tratamente pentru un look fresh si feminin.</p>
+            </article>
+            <article class="service-card reveal" data-service="Frizerie">
+              <img src="assets/service-clean-barber.jpg" alt="Frizerie si barbering" />
+              <span class="icon-ring"><i data-lucide="scissors"></i></span>
+              <h3>Frizerie</h3>
+              <p>Tuns modern, barba, contur si grooming realizate cu precizie.</p>
+            </article>
+            <article class="service-card reveal" data-service="Manichiura">
+              <img src="assets/service-clean-nails.jpg" alt="Manichiura eleganta" />
+              <span class="icon-ring"><i data-lucide="paintbrush-vertical"></i></span>
+              <h3>Manichiura</h3>
+              <p>Ingrijire eleganta si finisaje impecabile, cu atentie la fiecare detaliu.</p>
+            </article>
+            <article class="service-card reveal" data-service="Pedichiura">
+              <img src="assets/service-clean-pedicure.jpg" alt="Pedichiura premium" />
+              <span class="icon-ring"><i data-lucide="footprints"></i></span>
+              <h3>Pedichiura</h3>
+              <p>Confort, aspect ingrijit si servicii premium pentru starea ta de bine.</p>
+            </article>
+            <article class="service-card reveal" data-service="Cosmetica">
+              <img src="assets/service-clean-beauty.jpg" alt="Tratament cosmetic facial" />
+              <span class="icon-ring"><i data-lucide="flower-2"></i></span>
+              <h3>Cosmetica</h3>
+              <p>Servicii atent realizate pentru prospetime, rafinament si incredere.</p>
+            </article>
+            <article class="service-card reveal" data-service="Make-up">
+              <img src="assets/service-clean-makeup.jpg" alt="Machiaj profesional" />
+              <span class="icon-ring"><i data-lucide="brush"></i></span>
+              <h3>Make-up</h3>
+              <p>Machiaje moderne si expresive pentru un look memorabil.</p>
+            </article>
+          </div>
+
+          <div class="cta-strip reveal">
+            <span class="icon-ring"><i data-lucide="crown"></i></span>
+            <div>
+              <h3>Alege serviciul <em>potrivit pentru tine</em></h3>
+              <p>Descopera experienta 1st Hub si programeaza vizita intr-un spatiu creat pentru frumusete si rasfat.</p>
+            </div>
+            <a class="btn btn-primary" href="#preturi">
+              <i data-lucide="layout-list"></i>
+              Vezi toate serviciile
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <button class="btn btn-outline" type="button" data-open-booking>
+              <i data-lucide="calendar-check"></i>
+              Programeaza-te
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio section-dark" id="galerie">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow centered">Portofoliu signature</p>
+            <h2>Rezultate care <em>vorbesc de la sine</em></h2>
+            <p>
+              Fiecare detaliu este realizat cu grija, stil si precizie. Descopera o selectie din transformarile create
+              la 1st Hub.
+            </p>
+          </div>
+
+          <div class="filter-bar reveal" role="tablist" aria-label="Filtre galerie">
+            <button class="filter-btn active" type="button" data-filter="all">Toate</button>
+            <button class="filter-btn" type="button" data-filter="hair">Coafura</button>
+            <button class="filter-btn" type="button" data-filter="barber">Frizerie</button>
+            <button class="filter-btn" type="button" data-filter="nails">Manichiura</button>
+            <button class="filter-btn" type="button" data-filter="makeup">Make-up</button>
+            <button class="filter-btn" type="button" data-filter="beauty">Beauty</button>
+          </div>
+
+          <div class="portfolio-grid" data-gallery>
+            <article class="portfolio-card tall reveal" data-category="hair">
+              <img src="assets/portfolio-soft.jpg" alt="Coafura soft waves" />
+              <span><i data-lucide="sparkles"></i>Soft Waves</span>
+            </article>
+            <article class="portfolio-card reveal" data-category="barber">
+              <img src="assets/portfolio-skinfade.jpg" alt="Tunsoare skin fade" />
+              <span><i data-lucide="sparkles"></i>Skin Fade</span>
+            </article>
+            <article class="portfolio-card reveal" data-category="nails">
+              <img src="assets/portfolio-nude.jpg" alt="Manichiura nude elegance" />
+              <span><i data-lucide="sparkles"></i>Nude Elegance</span>
+            </article>
+            <article class="portfolio-card tall reveal" data-category="makeup">
+              <img src="assets/portfolio-bridal.jpg" alt="Machiaj bridal glow" />
+              <span><i data-lucide="sparkles"></i>Bridal Glow</span>
+            </article>
+            <article class="portfolio-card reveal" data-category="beauty">
+              <img src="assets/portfolio-fresh.jpg" alt="Tratament facial fresh skin" />
+              <span><i data-lucide="sparkles"></i>Fresh Skin</span>
+            </article>
+            <article class="portfolio-card reveal" data-category="hair">
+              <img src="assets/portfolio-luxury.jpg" alt="Coafura luxury finish" />
+              <span><i data-lucide="sparkles"></i>Luxury Finish</span>
+            </article>
+          </div>
+
+          <div class="cta-strip reveal">
+            <span class="icon-ring"><i data-lucide="crown"></i></span>
+            <div>
+              <h3>Vrei si tu un <em>look care te reprezinta?</em></h3>
+              <p>Programeaza-te acum si lasa-ne sa cream impreuna transformarea ta.</p>
+            </div>
+            <a class="btn btn-primary" href="#galerie">
+              <i data-lucide="images"></i>
+              Vezi galeria completa
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <button class="btn btn-outline" type="button" data-open-booking>
+              <i data-lucide="calendar-check"></i>
+              Programeaza-te
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing section-dark" id="preturi">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow centered">Preturi servicii</p>
+            <h2>Preturi clare pentru <em>servicii premium</em></h2>
+            <p>
+              Descopera tarifele pentru frizerie, coafura, manichiura, pedichiura si cosmetica, intr-un spatiu dedicat
+              frumusetii.
+            </p>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="price-card reveal">
+              <span class="icon-ring"><i data-lucide="armchair"></i></span>
+              <h3>Frizerie & Barbershop</h3>
+              <ul>
+                <li><span>Tuns Clasic / SkinFade</span><strong>80 RON</strong></li>
+                <li><span>Aranjat Barba</span><strong>50 RON</strong></li>
+                <li><span>Tuns + Aranjat Barba</span><strong>130 RON</strong></li>
+                <li><span>Tuns Par Lung</span><strong>100 RON</strong></li>
+                <li><span>Contur Brici</span><strong>60 RON</strong></li>
+                <li><span>Styling</span><strong>30 RON</strong></li>
+                <li><span>Masaj Capilar</span><strong>30 RON</strong></li>
+              </ul>
+            </article>
+            <article class="price-card reveal">
+              <span class="icon-ring"><i data-lucide="scissors"></i></span>
+              <h3>Coafura (Pachete)</h3>
+              <ul>
+                <li><span>Tuns Scurt</span><strong>140 RON</strong></li>
+                <li><span>Tuns Mediu</span><strong>180 RON</strong></li>
+                <li><span>Tuns Lung</span><strong>200 RON</strong></li>
+                <li><span>Spalat + Coafat Scurt</span><strong>90 RON</strong></li>
+                <li><span>Spalat + Coafat Mediu</span><strong>120 RON</strong></li>
+                <li><span>Vopsit Radacina / Scurt</span><strong>250/350 RON</strong></li>
+                <li><span>Vopsit Lung</span><strong>450/650 RON</strong></li>
+              </ul>
+            </article>
+            <article class="price-card reveal">
+              <span class="icon-ring"><i data-lucide="paintbrush-vertical"></i></span>
+              <h3>Manichiura & Pedichiura</h3>
+              <ul>
+                <li><span>Manichiura Clasica</span><strong>70 RON</strong></li>
+                <li><span>Manichiura Japoneza</span><strong>90 RON</strong></li>
+                <li><span>Manichiura Semi-Permanenta</span><strong>130 RON</strong></li>
+                <li><span>Manichiura Gel</span><strong>150 RON</strong></li>
+                <li><span>Constructie Gel</span><strong>180 RON</strong></li>
+                <li><span>Pedichiura Clasica</span><strong>110 RON</strong></li>
+                <li><span>Pedichiura Spa</span><strong>150 RON</strong></li>
+              </ul>
+            </article>
+            <article class="price-card wide reveal">
+              <span class="icon-ring"><i data-lucide="flower-2"></i></span>
+              <h3>Cosmetica</h3>
+              <ul class="two-col">
+                <li><span>Pensat</span><strong>80 RON</strong></li>
+                <li><span>Vopsit Sprancene</span><strong>20 RON</strong></li>
+                <li><span>Vopsit Gene</span><strong>20 RON</strong></li>
+                <li><span>Epilat Mustata</span><strong>15 RON</strong></li>
+                <li><span>Epilat Barbie</span><strong>15 RON</strong></li>
+                <li><span>Epilat Inghinal Total</span><strong>70 RON</strong></li>
+                <li><span>Epilat Picioare Scurt</span><strong>40 RON</strong></li>
+                <li><span>Epilat Picioare Lung</span><strong>70 RON</strong></li>
+                <li><span>Epilat Brate</span><strong>40 RON</strong></li>
+                <li><span>Axila</span><strong>40 RON</strong></li>
+                <li><span>Pometi</span><strong>15 RON</strong></li>
+                <li><span>Nas</span><strong>10 RON</strong></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="cta-strip reveal">
+            <span class="icon-ring"><i data-lucide="crown"></i></span>
+            <div>
+              <h3>Pregatita pentru o <em>experienta premium?</em></h3>
+              <p>Alege serviciul dorit si programeaza-ti urmatoarea vizita la 1st Hub.</p>
+            </div>
+            <a class="btn btn-primary" href="#servicii">
+              <i data-lucide="layout-list"></i>
+              Vezi toate serviciile
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <button class="btn btn-outline" type="button" data-open-booking>
+              <i data-lucide="calendar-check"></i>
+              Programeaza-te
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="team section-dark" id="echipa">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow centered">Echipa 1st Hub</p>
+            <h2>Faceti cunostinta cu <em>echipa noastra</em></h2>
+            <p>Profesionalism, experienta, dedicatie si implicare. Oameni faini intr-un singur loc.</p>
+          </div>
+
+          <div class="team-grid">
+            <article class="team-card reveal">
+              <img src="assets/team-clean-adrian.jpg" alt="Adrian Szanto" />
+              <span class="icon-ring"><i data-lucide="scissors"></i></span>
+              <h3>Adrian Szanto</h3>
+              <p>Founder & Hairstylist</p>
+            </article>
+            <article class="team-card reveal">
+              <img src="assets/team-clean-alina.jpg" alt="Alina Iusco" />
+              <span class="icon-ring"><i data-lucide="flower-2"></i></span>
+              <h3>Alina Iusco</h3>
+              <p>Founder & Hair Spa Specialist</p>
+            </article>
+            <article class="team-card reveal">
+              <img src="assets/team-clean-roxana.jpg" alt="Roxana Isfan" />
+              <span class="icon-ring"><i data-lucide="brush"></i></span>
+              <h3>Roxana Isfan</h3>
+              <p>Professional Cosmetician</p>
+            </article>
+            <article class="team-card reveal">
+              <img src="assets/team-clean-andrada.jpg" alt="Andrada Stancov" />
+              <span class="icon-ring"><i data-lucide="scissors"></i></span>
+              <h3>Andrada Stancov</h3>
+              <p>Hairstylist</p>
+            </article>
+            <article class="team-card reveal">
+              <img src="assets/team-clean-aris.jpg" alt="Aris Stancov" />
+              <span class="icon-ring"><i data-lucide="scissors"></i></span>
+              <h3>Aris Stancov</h3>
+              <p>Barber</p>
+            </article>
+            <article class="team-card reveal">
+              <img src="assets/team-clean-camelia.jpg" alt="Camelia Borza" />
+              <span class="icon-ring"><i data-lucide="paintbrush-vertical"></i></span>
+              <h3>Camelia Borza</h3>
+              <p>Nail Technician</p>
+            </article>
+          </div>
+
+          <div class="team-strip reveal">
+            <i data-lucide="users"></i>
+            <p>O echipa atenta la detalii, pregatita sa iti evidentieze frumusetea.</p>
+            <a class="btn btn-primary" href="#servicii">
+              <i data-lucide="sparkles"></i>
+              Descopera serviciile
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <button class="btn btn-outline" type="button" data-open-booking>
+              <i data-lucide="calendar-check"></i>
+              Programeaza-te
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="partner section-dark" aria-labelledby="partner-title">
+        <div class="partner-media" aria-hidden="true"></div>
+        <div class="container partner-grid">
+          <div class="partner-copy reveal">
+            <p class="eyebrow">Colaborare exclusiva</p>
+            <h2 id="partner-title">Roxana Isfan <em>Beauty</em></h2>
+            <p class="large">
+              Partenerul nostru de incredere in frumusetea care pune in valoare naturaletea fiecarei femei.
+            </p>
+            <p>
+              Tehnician si Master in stilizarea sprancenelor si a extensiilor de gene, Roxana aduce experienta
+              acreditata in masaj facial, tratamente faciale si o gama completa de servicii de infrumusetare.
+            </p>
+            <div class="partner-services" aria-label="Servicii Roxana Isfan Beauty">
+              <span><i data-lucide="eye"></i>Stilizare Sprancene</span>
+              <span><i data-lucide="waves"></i>Extensii Gene</span>
+              <span><i data-lucide="hand-heart"></i>Masaj Facial</span>
+              <span><i data-lucide="flower-2"></i>Tratamente Faciale</span>
+              <span><i data-lucide="sparkles"></i>Servicii Complete</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews section-dark" aria-labelledby="reviews-title">
+        <div class="container reviews-grid">
+          <div class="reviews-intro reveal">
+            <p class="eyebrow">Ce spun clientele</p>
+            <h2 id="reviews-title">Recenzii verificate, direct de pe Google Business.</h2>
+            <strong>5.0</strong>
+            <div class="stars" aria-label="5 stele">★★★★★</div>
+            <span>recenzii 5 stele pe Google</span>
+          </div>
+
+          <article class="review-card reveal">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>
+              O recomand din tot sufletul pe Roxana! Este extrem de atenta la detalii, rabdatoare si reuseste de
+              fiecare data sa imi faca sprancenele exact asa cum imi doresc.
+            </p>
+            <footer><b>A</b><span>Alexandra L.<small>Stilizare sprancene</small></span><strong>G</strong></footer>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>
+              Roxana pune cele mai naturale gene ever. Este foarte profi, se misca repede pentru calitatea pe care o
+              ofera si este si o persoana placuta.
+            </p>
+            <footer><b>C</b><span>Catalina C.<small>Extensii gene</small></span><strong>G</strong></footer>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>
+              Mi se pare impresionant cat de eficient poate fi acest tip de masaj. Diferenta se simte imediat, iar
+              starea generala este complet schimbata.
+            </p>
+            <footer><b>S</b><span>Simona P.<small>Masaj facial</small></span><strong>G</strong></footer>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <p>
+              Roxana este minunata si foarte profi in ceea ce face. O recomand cu drag tuturor femeilor ce isi doresc
+              un ten de 3 stele.
+            </p>
+            <footer><b>I</b><span>Ioana T.<small>Tratament facial</small></span><strong>G</strong></footer>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-dark" id="contact">
+        <div class="contact-media" aria-hidden="true"></div>
+        <div class="container contact-grid">
+          <div class="contact-copy reveal">
+            <p class="eyebrow">Programare & contact</p>
+            <h2>Pregatita pentru urmatoarea ta transformare? <em>Programeaza-te la 1st Hub</em></h2>
+            <p>
+              Fie ca iti doresti coafura, frizerie, manichiura sau servicii de infrumusetare, echipa noastra este
+              pregatita sa iti ofere o experienta premium, intr-un spatiu creat pentru stil si rezultate care se vad.
+            </p>
+            <div class="contact-benefits">
+              <span><i data-lucide="calendar-days"></i>Programari rapide</span>
+              <span><i data-lucide="user-round"></i>Consiliere personalizata</span>
+              <span><i data-lucide="gem"></i>Experienta premium</span>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-primary" type="button" data-open-booking>
+                <i data-lucide="calendar-days"></i>
+                Programeaza-te acum
+                <i data-lucide="arrow-right"></i>
+              </button>
+              <a class="btn btn-ghost" href="tel:+40754092015">
+                <i data-lucide="phone"></i>
+                Suna acum
+              </a>
+            </div>
+          </div>
+
+          <aside class="phone-panel reveal">
+            <span class="phone-icon"><i data-lucide="phone"></i></span>
+            <p>Suna-ne acum</p>
+            <a href="tel:+40754092015">0754 092 015</a>
+            <span>Te ajutam cu alegerea serviciului potrivit.</span>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <section class="footer-brand">
+          <div class="footer-logo"><img src="assets/logo.png" alt="1st Hub" /></div>
+          <h2>1st Hub</h2>
+          <p>Un spatiu premium dedicat frumusetii, stilului si experientelor care se simt la fel de bine pe cat se vad.</p>
+          <strong>Beauty Salon · Timisoara</strong>
+          <address class="footer-address">
+            <i data-lucide="map-pin"></i>
+            <span>Calea Torontalului 50,<br />300254 Timi&#537;oara, Romania</span>
+            <a
+              href="https://www.google.com/maps/place/1st+hub/@45.772037,21.2173714,17z/data=!3m1!4b1!4m6!3m5!1s0x474567d3aa7f09ed:0x1b4fd2fd94f2cff5!8m2!3d45.772037!4d21.2173714!16s%2Fg%2F11x7qm2nv1?hl=en&entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D"
+              target="_blank"
+              rel="noopener"
+            >
+              Directii de condus
+            </a>
+          </address>
+        </section>
+
+        <nav class="footer-nav" aria-label="Navigare rapida">
+          <h3>Navigare rapida</h3>
+          <a href="#acasa">Acasa</a>
+          <a href="#despre">Despre</a>
+          <a href="#servicii">Servicii</a>
+          <a href="#galerie">Portofoliu</a>
+          <a href="#preturi">Preturi</a>
+          <a href="#echipa">Echipa</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Servicii">
+          <h3>Servicii</h3>
+          <a href="#servicii">Coafura</a>
+          <a href="#servicii">Frizerie</a>
+          <a href="#servicii">Manichiura</a>
+          <a href="#servicii">Pedichiura</a>
+          <a href="#servicii">Cosmetica</a>
+          <a href="#servicii">Make-up</a>
+        </nav>
+
+        <section class="footer-contact">
+          <h3>Programari & Contact</h3>
+          <p>Programeaza-te cu incredere. Suna-ne sau fa o programare si lasa-ne sa iti oferim o experienta premium.</p>
+          <a class="footer-phone" href="tel:+40754092015"><i data-lucide="phone"></i>0754 092 015</a>
+          <div class="footer-actions">
+            <button class="btn btn-primary" type="button" data-open-booking>Programeaza-te</button>
+            <a class="btn btn-outline" href="tel:+40754092015">Suna acum</a>
+          </div>
+          <a
+            class="footer-map-link"
+            href="https://www.google.com/maps/place/1st+hub/@45.772037,21.2173714,17z/data=!3m1!4b1!4m6!3m5!1s0x474567d3aa7f09ed:0x1b4fd2fd94f2cff5!8m2!3d45.772037!4d21.2173714!16s%2Fg%2F11x7qm2nv1?hl=en&entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            rel="noopener"
+          >
+            <i data-lucide="navigation"></i>
+            Calea Torontalului 50, 300254 Timi&#537;oara
+          </a>
+          <p class="hours">
+            <i data-lucide="clock-3"></i>
+            <span><strong>ORAR</strong>Luni - Vineri: 10:00 - 20:00<br />S&#226;mb&#259;t&#259;: 10:00 - 16:00</span>
+          </p>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 1st Hub. Toate drepturile rezervate.</p>
+        <div>
+          <a href="https://www.instagram.com/" aria-label="Instagram"><i data-lucide="instagram"></i>Instagram</a>
+          <a href="https://www.facebook.com/" aria-label="Facebook"><i data-lucide="thumbs-up"></i>Facebook</a>
+          <a href="https://www.tiktok.com/" aria-label="TikTok"><i data-lucide="music-2"></i>TikTok</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-title" hidden data-booking-modal>
+      <div class="modal-backdrop" data-close-booking></div>
+      <div class="modal-panel">
+        <button class="modal-close" type="button" aria-label="Inchide formularul" data-close-booking>
+          <i data-lucide="x"></i>
+        </button>
+        <p class="eyebrow">Programare rapida</p>
+        <h2 id="booking-title">Alege serviciul si lasa-ne datele tale.</h2>
+        <form class="booking-form" data-booking-form>
+          <label>
+            Nume
+            <input name="name" type="text" autocomplete="name" required placeholder="Numele tau" />
+          </label>
+          <label>
+            Telefon
+            <input name="phone" type="tel" autocomplete="tel" required placeholder="0754 092 015" />
+          </label>
+          <label>
+            Serviciu
+            <select name="service" required>
+              <option value="">Alege un serviciu</option>
+              <option>Coafura</option>
+              <option>Frizerie</option>
+              <option>Manichiura</option>
+              <option>Pedichiura</option>
+              <option>Cosmetica</option>
+              <option>Make-up</option>
+            </select>
+          </label>
+          <label>
+            Data preferata
+            <input name="date" type="date" required />
+          </label>
+          <label class="full">
+            Mesaj
+            <textarea name="message" rows="4" placeholder="Spune-ne ce rezultat iti doresti"></textarea>
+          </label>
+          <button class="btn btn-primary full" type="submit">
+            <i data-lucide="send"></i>
+            Trimite solicitarea
+          </button>
+          <p class="form-status" role="status" data-form-status></p>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
